@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Modern Signup Page</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:'Poppins',sans-serif;
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:
+      linear-gradient(135deg,#0f172a,#1e293b,#111827);
+      padding:20px;
+      overflow:hidden;
+      position:relative;
+    }
+
+    /* Background Glow */
+
+    body::before{
+      content:"";
+      position:absolute;
+      width:300px;
+      height:300px;
+      background:#22c55e;
+      filter:blur(140px);
+      top:-80px;
+      left:-80px;
+      opacity:0.35;
+    }
+
+    body::after{
+      content:"";
+      position:absolute;
+      width:280px;
+      height:280px;
+      background:#3b82f6;
+      filter:blur(140px);
+      bottom:-80px;
+      right:-80px;
+      opacity:0.3;
+    }
+
+    .card{
+      width:100%;
+      max-width:420px;
+      padding:40px;
+      border-radius:28px;
+
+      background:rgba(255,255,255,0.08);
+      border:1px solid rgba(255,255,255,0.1);
+
+      backdrop-filter:blur(20px);
+
+      box-shadow:
+      0 20px 50px rgba(0,0,0,0.35);
+
+      position:relative;
+      z-index:2;
+    }
+
+    .logo{
+      width:70px;
+      height:70px;
+      margin:auto;
+      margin-bottom:20px;
+
+      border-radius:50%;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      background:linear-gradient(135deg,#22c55e,#16a34a);
+
+      color:white;
+      font-size:28px;
+      font-weight:700;
+
+      box-shadow:
+      0 10px 30px rgba(34,197,94,0.35);
+    }
+
+    h2{
+      text-align:center;
+      color:white;
+      font-size:34px;
+      margin-bottom:10px;
+    }
+
+    .subtitle{
+      text-align:center;
+      color:#cbd5e1;
+      font-size:15px;
+      margin-bottom:35px;
+      line-height:1.6;
+    }
+
+    form{
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+    }
+
+    .input-group{
+      position:relative;
+    }
+
+    input{
+      width:100%;
+      padding:16px 18px;
+      border-radius:14px;
+      border:1px solid rgba(255,255,255,0.1);
+
+      background:rgba(255,255,255,0.06);
+
+      color:white;
+      font-size:15px;
+
+      outline:none;
+      transition:0.3s;
+    }
+
+    input::placeholder{
+      color:#94a3b8;
+    }
+
+    input:focus{
+      border-color:#22c55e;
+      box-shadow:
+      0 0 0 4px rgba(34,197,94,0.15);
+      background:rgba(255,255,255,0.09);
+    }
+
+    button{
+      margin-top:10px;
+      padding:16px;
+      border:none;
+      border-radius:14px;
+
+      background:
+      linear-gradient(135deg,#22c55e,#16a34a);
+
+      color:white;
+      font-size:16px;
+      font-weight:600;
+
+      cursor:pointer;
+      transition:0.3s;
+
+      box-shadow:
+      0 12px 30px rgba(34,197,94,0.35);
+    }
+
+    button:hover{
+      transform:translateY(-3px);
+      box-shadow:
+      0 18px 35px rgba(34,197,94,0.45);
+    }
+
+    .bottom-text{
+      margin-top:24px;
+      text-align:center;
+      color:#cbd5e1;
+      font-size:14px;
+    }
+
+    .bottom-text a{
+      color:#22c55e;
+      text-decoration:none;
+      font-weight:600;
+    }
+
+    .bottom-text a:hover{
+      text-decoration:underline;
+    }
+
+    /* Responsive */
+
+    @media(max-width:480px){
+
+      .card{
+        padding:28px;
+      }
+
+      h2{
+        font-size:28px;
+      }
+
+      .subtitle{
+        font-size:14px;
+      }
+
+      input{
+        padding:14px 16px;
+      }
+
+      button{
+        padding:14px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+
+    <div class="logo">
+      VN
+    </div>
+
+    <h2>Create Account</h2>
+
+    <p class="subtitle">
+      Join us today and start your amazing journey with a modern experience.
+    </p>
+
+    <form>
+
+      <div class="input-group">
+        <input type="text" placeholder="First Name" required>
+      </div>
+
+      <div class="input-group">
+        <input type="text" placeholder="Last Name" required>
+      </div>
+
+      <div class="input-group">
+        <input type="email" placeholder="Email Address" required>
+      </div>
+
+      <div class="input-group">
+        <input type="password" placeholder="Password" required>
+      </div>
+
+      <div class="input-group">
+        <input type="tel" placeholder="Phone Number" required>
+      </div>
+
+      <button type="submit">
+        Create Account
+      </button>
+
+    </form>
+
+    <div class="bottom-text">
+      Already have an account?
+      <a href="#">Login</a>
+    </div>
+
+  </div>
+
+</body>
+</html>
